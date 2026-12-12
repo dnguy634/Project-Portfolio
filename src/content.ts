@@ -2,7 +2,7 @@
 
 export const profile = {
   name: 'Daniel Nguyen',
-  role: 'Product · Program · Presales',
+  role: 'Product · Program Management',
   location: 'Anaheim, CA',
   summary:
     'CS + Business grad who builds and ships products end to end. Shipped a full-stack AI app on AWS and drove product work at BeReal, News Corp, and NASA L’Space.',
