@@ -47,13 +47,14 @@ export const projects: Project[] = [
       'Compared implied odds across sportsbooks and DFS platforms to find picks with a measurable edge, with every result tracked publicly in Pikkit. Built CourtVision in-house to speed up research for members.',
     ],
   },
-      {
+  {
     name: 'Todo List',
-    tagline: 'Responsive task manager',
+    tagline: 'React app for tracking school labs and projects',
     description: [
-      'A to-do app for adding, completing and deleting tasks, with a layout that works on both phone and desktop.',
+      'Built an interactive to-do app to keep track of my own school labs and projects.',
+      'Organized it into reusable React components with state management that updates the list instantly as tasks change. Built with Vite for fast local development and an optimized production build.',
     ],
-    stack: ['JavaScript', 'HTML', 'CSS'],
+    stack: ['React', 'JavaScript', 'Vite'],
     links: [
       { label: 'Live demo', href: 'https://todo-list-dnguy634.netlify.app/' },
     ],
